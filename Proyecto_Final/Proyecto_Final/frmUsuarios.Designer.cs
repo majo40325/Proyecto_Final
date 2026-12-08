@@ -36,12 +36,16 @@ namespace Proyecto_Final
 		/// </summary>
 		private void InitializeComponent()
 		{
+			this.SuspendLayout();
 			// 
 			// frmUsuarios
 			// 
+			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.Text = "frmUsuarios";
+			this.ClientSize = new System.Drawing.Size(534, 511);
 			this.Name = "frmUsuarios";
+			this.Text = "frmUsuarios";
+			this.ResumeLayout(false);
 		}
 	}
 }
