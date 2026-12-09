@@ -28,5 +28,17 @@ namespace Proyecto_Final
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void ToolStripButton4Click(object sender, EventArgs e)
+		{
+			Application.Exit();
+		}
+		
+		void ToolStripButton3Click(object sender, EventArgs e)
+		{
+			this.Close();
+			MainForm m = new MainForm();
+			m.Show();
+		}
 	}
 }
