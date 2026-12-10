@@ -65,6 +65,7 @@ namespace Proyecto_Final
 			this.toolStripButton1.Name = "toolStripButton1";
 			this.toolStripButton1.Size = new System.Drawing.Size(58, 22);
 			this.toolStripButton1.Text = "CRUD";
+			this.toolStripButton1.Click += new System.EventHandler(this.ToolStripButton1Click);
 			// 
 			// toolStripButton2
 			// 
@@ -100,6 +101,7 @@ namespace Proyecto_Final
 			this.ClientSize = new System.Drawing.Size(534, 511);
 			this.Controls.Add(this.toolStrip1);
 			this.Name = "frmUsuarios";
+			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "frmUsuarios";
 			this.toolStrip1.ResumeLayout(false);
 			this.toolStrip1.PerformLayout();

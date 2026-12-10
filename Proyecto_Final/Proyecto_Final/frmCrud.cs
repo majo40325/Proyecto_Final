@@ -28,5 +28,12 @@ namespace Proyecto_Final
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void BtnCerrarClick(object sender, EventArgs e)
+		{
+			this.Close();
+			frmUsuarios Usuarios = new frmUsuarios();
+			Usuarios.Focus();
+		}
 	}
 }

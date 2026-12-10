@@ -36,12 +36,32 @@ namespace Proyecto_Final
 		/// </summary>
 		private void InitializeComponent()
 		{
+			this.btnCerrar = new System.Windows.Forms.Button();
+			this.SuspendLayout();
+			// 
+			// btnCerrar
+			// 
+			this.btnCerrar.BackColor = System.Drawing.Color.SlateGray;
+			this.btnCerrar.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnCerrar.Location = new System.Drawing.Point(120, 329);
+			this.btnCerrar.Name = "btnCerrar";
+			this.btnCerrar.Size = new System.Drawing.Size(148, 20);
+			this.btnCerrar.TabIndex = 0;
+			this.btnCerrar.Text = "CERRAR";
+			this.btnCerrar.UseVisualStyleBackColor = false;
+			this.btnCerrar.Click += new System.EventHandler(this.BtnCerrarClick);
 			// 
 			// frmCrud
 			// 
+			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.Text = "frmCrud";
+			this.ClientSize = new System.Drawing.Size(384, 361);
+			this.Controls.Add(this.btnCerrar);
 			this.Name = "frmCrud";
+			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+			this.Text = "frmCrud";
+			this.ResumeLayout(false);
 		}
+		private System.Windows.Forms.Button btnCerrar;
 	}
 }
