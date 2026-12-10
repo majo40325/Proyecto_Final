@@ -73,6 +73,7 @@ namespace Proyecto_Final
 			this.toolStripButton2.Name = "toolStripButton2";
 			this.toolStripButton2.Size = new System.Drawing.Size(89, 22);
 			this.toolStripButton2.Text = "Acerca De...";
+			this.toolStripButton2.Click += new System.EventHandler(this.ToolStripButton2Click);
 			// 
 			// toolStripButton3
 			// 

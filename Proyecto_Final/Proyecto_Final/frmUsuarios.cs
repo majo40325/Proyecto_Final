@@ -40,5 +40,12 @@ namespace Proyecto_Final
 			MainForm m = new MainForm();
 			m.Show();
 		}
+		
+		void ToolStripButton2Click(object sender, EventArgs e)
+		{
+			this.Close();
+			frm k = new frm();
+			k.Show();
+		}
 	}
 }
