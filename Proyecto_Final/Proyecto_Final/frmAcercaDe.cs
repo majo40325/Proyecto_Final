@@ -32,6 +32,13 @@ namespace Proyecto_Final
 		void Button1Click(object sender, EventArgs e)
 		{
 			this.Close();
+			frmUsuarios Usuarios = new frmUsuarios();
+			Usuarios.Focus();
+		}
+		
+		void FrmAcercaDeLoad(object sender, EventArgs e)
+		{
+			
 		}
 	}
 }

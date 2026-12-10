@@ -33,3 +33,14 @@ C:\Users\ADMIN\Downloads\Proyecto_Final-main\Proyecto_Final\Proyecto_Final\obj\D
 C:\Users\ADMIN\Downloads\Proyecto_Final-main\Proyecto_Final\Proyecto_Final\bin\Debug\Proyecto_Final.exe
 C:\Users\ADMIN\Downloads\Proyecto_Final-main\Proyecto_Final\Proyecto_Final\bin\Debug\Proyecto_Final.pdb
 C:\Users\ADMIN\Downloads\Proyecto_Final-main\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.frmAcercaDe.resources
+C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\bin\Debug\Proyecto_Final.exe
+C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\bin\Debug\Proyecto_Final.pdb
+C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.csprojResolveAssemblyReference.cache
+C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.frm.resources
+C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.frmAcercaDe.resources
+C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.frmUsuarios.resources
+C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.MainForm.resources
+C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.csproj.GenerateResource.Cache
+C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.exe
+C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.pdb
+C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.frmCrud.resources

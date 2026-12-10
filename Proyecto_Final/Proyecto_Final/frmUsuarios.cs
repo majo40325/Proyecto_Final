@@ -48,9 +48,40 @@ namespace Proyecto_Final
 		
 		void ToolStripButton2Click(object sender, EventArgs e)
 		{
-			this.Close();
-			frm k = new frm();
-			k.Show();
+		    foreach (Form frm in Application.OpenForms)
+		    {
+		        if (frm is frmAcercaDe)
+		        {
+		            if (frm.WindowState == FormWindowState.Minimized)
+		                frm.WindowState = FormWindowState.Normal;
+		            
+		            frm.BringToFront();
+		            frm.Activate();
+		            return;
+		        }
+		    }
+		    
+		    frmAcercaDe k = new frmAcercaDe();
+		    k.Show(this);
+		}
+		
+		void ToolStripButton1Click(object sender, EventArgs e)
+		{
+		    foreach (Form frm in Application.OpenForms)
+		    {
+		        if (frm is frmCrud)
+		        {
+		            if (frm.WindowState == FormWindowState.Minimized)
+		                frm.WindowState = FormWindowState.Normal;
+		            
+		            frm.BringToFront();
+		            frm.Activate();
+		            return;
+		        }
+		    }
+
+		    frmCrud c = new frmCrud();
+		    c.Show(this);
 		}
 	}
 }
