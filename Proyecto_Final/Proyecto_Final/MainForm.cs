@@ -77,5 +77,11 @@ namespace Proyecto_Final
 				}
 			}
 		}
+		
+		void Button2Click(object sender, EventArgs e)
+		{
+			frmCrud c = new frmCrud();
+		    c.Show(this);			
+		}
 	}
 }
