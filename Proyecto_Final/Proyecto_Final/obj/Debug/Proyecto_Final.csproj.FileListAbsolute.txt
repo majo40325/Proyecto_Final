@@ -44,3 +44,13 @@ C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto
 C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.exe
 C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.pdb
 C:\Users\USUARIO\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.frmCrud.resources
+C:\Users\kevin\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.csprojResolveAssemblyReference.cache
+C:\Users\kevin\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.frmAcercaDe.resources
+C:\Users\kevin\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.frmCrud.resources
+C:\Users\kevin\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.frmUsuarios.resources
+C:\Users\kevin\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.MainForm.resources
+C:\Users\kevin\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.csproj.GenerateResource.Cache
+C:\Users\kevin\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.exe
+C:\Users\kevin\Proyecto_Final\Proyecto_Final\Proyecto_Final\bin\Debug\Proyecto_Final.exe
+C:\Users\kevin\Proyecto_Final\Proyecto_Final\Proyecto_Final\bin\Debug\Proyecto_Final.pdb
+C:\Users\kevin\Proyecto_Final\Proyecto_Final\Proyecto_Final\obj\Debug\Proyecto_Final.pdb

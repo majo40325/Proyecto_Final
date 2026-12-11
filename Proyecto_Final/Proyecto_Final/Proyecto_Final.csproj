@@ -47,10 +47,6 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="frm.cs" />
-    <Compile Include="frm.Designer.cs">
-      <DependentUpon>frm.cs</DependentUpon>
-    </Compile>
     <Compile Include="frmAcercaDe.cs" />
     <Compile Include="frmAcercaDe.Designer.cs">
       <DependentUpon>frmAcercaDe.cs</DependentUpon>
@@ -71,9 +67,6 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="frm.resx">
-      <DependentUpon>frm.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="frmAcercaDe.resx">
       <DependentUpon>frmAcercaDe.cs</DependentUpon>
     </EmbeddedResource>
