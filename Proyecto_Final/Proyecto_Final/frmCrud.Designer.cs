@@ -153,11 +153,11 @@ namespace Proyecto_Final
 			// 
 			// label5
 			// 
-			this.label5.Location = new System.Drawing.Point(259, 32);
+			this.label5.Location = new System.Drawing.Point(250, 32);
 			this.label5.Name = "label5";
 			this.label5.Size = new System.Drawing.Size(100, 23);
 			this.label5.TabIndex = 10;
-			this.label5.Text = "Semestre (num):";
+			this.label5.Text = "Semestre:";
 			// 
 			// label6
 			// 
@@ -197,9 +197,9 @@ namespace Proyecto_Final
 			// 
 			// txtSemestre
 			// 
-			this.txtSemestre.Location = new System.Drawing.Point(341, 29);
+			this.txtSemestre.Location = new System.Drawing.Point(301, 29);
 			this.txtSemestre.Name = "txtSemestre";
-			this.txtSemestre.Size = new System.Drawing.Size(98, 20);
+			this.txtSemestre.Size = new System.Drawing.Size(43, 20);
 			this.txtSemestre.TabIndex = 16;
 			// 
 			// txtEspecialidad

@@ -19,14 +19,9 @@ namespace Proyecto_Final
 	{
 		public frmUsuarios()
 		{
-			//
-			// The InitializeComponent() call is required for Windows Forms designer support.
-			//
 			InitializeComponent();
-			
-			//
-			// TODO: Add constructor code after the InitializeComponent() call.
-			//
+			IsMdiContainer = true;
+			this.WindowState = FormWindowState.Maximized;
 		}
 		
 		void ToolStripButton4Click(object sender, EventArgs e)
@@ -48,6 +43,11 @@ namespace Proyecto_Final
 		
 		void ToolStripButton2Click(object sender, EventArgs e)
 		{
+			frmAcercaDe acerca = new frmAcercaDe();
+			acerca.MdiParent = this;
+			acerca.WindowState = FormWindowState.Maximized;
+			acerca.Show();
+			
 		    foreach (Form frm in Application.OpenForms)
 		    {
 		        if (frm is frmAcercaDe)
@@ -67,6 +67,11 @@ namespace Proyecto_Final
 		
 		void ToolStripButton1Click(object sender, EventArgs e)
 		{
+			frmCrud crud = new frmCrud();
+			crud.MdiParent = this;
+			crud.WindowState = FormWindowState.Maximized;
+			crud.Show();
+			
 		    foreach (Form frm in Application.OpenForms)
 		    {
 		        if (frm is frmCrud)
@@ -79,9 +84,6 @@ namespace Proyecto_Final
 		            return;
 		        }
 		    }
-
-		    frmCrud c = new frmCrud();
-		    c.Show(this);
 		}
 	}
 }
